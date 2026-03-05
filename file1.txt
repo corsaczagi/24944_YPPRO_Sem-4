@@ -1,6 +1,8 @@
 file1
 
 m01 first line
+m02 new task first line not finished from 1 stash
 m01 second line
 m02 bugfix
 m01 third line
+m02 new task second line not ready from 1 stash

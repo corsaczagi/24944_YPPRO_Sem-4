@@ -1,0 +1,5 @@
+file2
+
+m02 new task one line from 1 stash
+m02 new task two lines from 1 stash
+m04 new last line on master
