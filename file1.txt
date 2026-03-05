@@ -2,7 +2,10 @@ file1
 
 m01 first line
 m02 new task first line not finished from 1 stash
+m05 new feature-2 keep in file
 m01 second line
 m02 bugfix
+m05 new feature-2 keep in file
 m01 third line
 m02 new task second line not ready from 1 stash
+m05 new feature-2 keep in file
